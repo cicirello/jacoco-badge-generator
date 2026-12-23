@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased] - 2026-10-27
+## [Unreleased] - 2026-12-23
 
 ### Added
 
@@ -17,8 +17,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 ### Dependencies
-* Bump `cicirello/pyaction` to `3.14.8-gh-2.103.2`
-* Bump Python to 3.14 in the action's container
+* Bump `cicirello/pyaction` to `3.15.3-gh-2.108.0`
+* Bump Python to 3.15 in the action's container
 * Bump minimum supported Python version to 3.10 for CLI-mode
   
 ### CI/CD
