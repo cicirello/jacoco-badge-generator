@@ -20,13 +20,14 @@ on:
   schedule:
     - cron: '36 23 * * 5'
 
-permissions:
-  contents: read
-
 jobs:
   analyze:
     name: Analyze
     runs-on: ubuntu-latest
+    
+    permissions:
+      contents: read       # Required for private repositories (to checkout code)
+      security-events: write # Required for all repositories (to upload SARIF results)
 
     strategy:
       fail-fast: false
