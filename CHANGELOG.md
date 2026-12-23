@@ -19,7 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Dependencies
 * Bump `cicirello/pyaction` to `3.15.3-gh-2.108.0`
 * Bump Python to 3.15 in the action's container
-* Bump minimum supported Python version to 3.10 for CLI-mode
+* Bump minimum supported Python version to 3.11 for CLI-mode
   
 ### CI/CD
 * Matrix testing for Python versions 3.11 through 3.15 for unit tests.
