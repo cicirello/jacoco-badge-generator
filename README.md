@@ -1107,7 +1107,7 @@ be used as a command-line utility outside of GitHub Actions.
 
 ### Installing from PyPI
 
-The jacoco-badge-generator requires Python 3 (and has been tested with 3.8 and above).
+The jacoco-badge-generator requires Python 3 (and has been tested with 3.11 and above).
 
 To install from PyPi (Unix and MacOS):
 
